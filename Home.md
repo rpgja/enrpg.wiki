@@ -12,7 +12,10 @@ Welcome to the enrpg wiki!
 - Material-UI
 ## バージョン管理
 - git
-## その他
+## プロジェクト管理
+- コミュニケーションツール
+  - Discord
+  - Excalidraw（オンラインホワイトボード）
 - GitHub Issues
   - Issueの管理（未運用）
   - 新機能の提案
