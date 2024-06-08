@@ -20,9 +20,9 @@ Welcome to the enrpg wiki!
 - GitHub Issues
   - Issueの管理（未運用）
   - 新機能の提案
-- GitHub Projects（未運用）
+- GitHub Projects
   - ToDoリスト
-  - マイルストーンを見せること
+  - マイルストーンを見せること（未運用）
 - GitHub Wiki
   - tips
   - 仕様書（未運用）
