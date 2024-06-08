@@ -6,6 +6,7 @@ Welcome to the enrpg wiki!
 # enrpg開発の採用技術
 ## 言語
 - TypeScript
+  - Bun（JavaScriptランタイム）
 ## フレームワーク
 - Next.js
 - React
