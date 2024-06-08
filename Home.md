@@ -1,0 +1,26 @@
+Welcome to the enrpg wiki!
+
+# enrpgの理念
+- ゲームを作るエディタの提供
+
+# enrpg開発の採用技術
+## 言語
+- TypeScript
+## フレームワーク
+- Next.js
+- React
+- Material-UI
+## バージョン管理
+- git
+## その他
+- GitHub Issues
+  - Issueの管理（未運用）
+  - 新機能の提案
+- GitHub Projects（未運用）
+  - ToDoリスト
+  - マイルストーンを見せること
+- GitHub Wiki
+  - tips
+  - 仕様書（未運用）
+# contributor募集中！
+- お前らの寄稿待ってるぜ！
